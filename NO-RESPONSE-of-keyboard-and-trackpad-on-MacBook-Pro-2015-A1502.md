@@ -11,19 +11,19 @@ If you have a warranty, otherwise you will spend 200-600 for your old MacBook.
 
 ### None Hardware Replacement Solutions
 #### 1
-CH: 开机时按住Command+Option+R+P重置NVRAM解决，后来想重置NVRAM发现四个键也是无效的。(https://support.apple.com/zh-cn/HT204063)
+CN: 开机时按住Command+Option+R+P重置NVRAM解决，后来想重置NVRAM发现四个键也是无效的。(https://support.apple.com/zh-cn/HT204063)
 
 
 EN: Reset NVRAM (https://support.apple.com/en-us/HT204063)
 
 #### 2
-CH: 进入内建恢复系统，触摸板键盘是正常的. (https://support.apple.com/zh-cn/HT201314)
+CN: 进入内建恢复系统，触摸板键盘是正常的. (https://support.apple.com/zh-cn/HT201314)
 
 
 EN: Enter Recovery System, the keyboard and trackpad are supposed to be work and then restart. (https://support.apple.com/en-us/HT201314)
 
 #### 3
-CH: 重置SMC (https://support.apple.com/zh-cn/HT201295)
+CN: 重置SMC (https://support.apple.com/zh-cn/HT201295)
 
 
 EN: Reset SMC (https://support.apple.com/en-us/HT201295)
