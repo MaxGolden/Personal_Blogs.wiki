@@ -1,17 +1,18 @@
-## https://learngitbranching.js.org/
+# https://learngitbranching.js.org/
 
-### Branch
+## Branch
 
 git checkout -b <new-name-of-your-branch>
 
-### Merge
+## Merge
 
-git merge bugFix
+
+#### git merge bugFix
 ---
-git checkout bugFix
-git merge master??
+#### git checkout bugFix
+#### git merge master??
 ---
-### Git rebase
+## Git rebase
 git checkout -b <>
 git commit
 git checkout master
@@ -34,5 +35,5 @@ git branch -f master HEAD~3
 git branch -f master C6
 git branch -f master C0
 
-
+## 
 
