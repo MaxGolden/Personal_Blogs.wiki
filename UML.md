@@ -1,14 +1,14 @@
 # UML Design
-## PPT Link: 
+## PPT Link: https://github.com/MaxGolden/Personal_Blogs/blob/master/UML/CS5551-UML%20Tutorial.pptx
 ## Class Diagram
 
 
 ## Sequence Diagram
 
-
+https://github.com/MaxGolden/Personal_Blogs/blob/master/UML/Online_Shopping_System.png
 
 ## State Diagram
-
+https://github.com/MaxGolden/Personal_Blogs/blob/master/UML/SD_Online_Shopping.png
 
 ### Web Source
 
