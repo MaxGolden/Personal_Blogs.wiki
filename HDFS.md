@@ -3,7 +3,9 @@
 Canvas Discussion
 blockchain
 
-
+## Install Hadoop
+### commands: 
+hdfs dfs -ds/
 
 Hadoop Distributed File System
 
