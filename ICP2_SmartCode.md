@@ -10,3 +10,8 @@ Line 34 and Line 43-59, ng-repeat with the ng-mdoel!
 for (var i = 0; i < hours.length && i < 6; i++) {
 
 ## line 34-38 line54-59 [].push ???
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push
+
+## ng-repeat {{}}
+34-38
