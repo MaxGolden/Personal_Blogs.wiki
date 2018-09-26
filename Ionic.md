@@ -29,4 +29,21 @@ $ `ionic cordova run android` <br>
 
 * lib - libraries like angular js are stored here
 
+---
+## Tools for testing angularjs applications:
+* Karma   - JavaScript command line tool
+* Jasmine - framework for testing JavaScript
+
+### Installation
+#### Go to your angular project folder in node js terminal and execute the following commands:
+* npm i -g npm-check-updates
+* npm-check-updates –u
+* npm install
+* npm init   
+* npm install angular --save  
+* npm install -g karma-cli   
+* npm install karma-jasmine jasmine-core --save-dev  
+* npm install karma-phantomjs-launcher --save-dev 
+* npm install angular-mocks --save-dev
+
 
