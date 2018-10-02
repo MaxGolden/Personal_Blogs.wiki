@@ -3,7 +3,7 @@
 
 $ `cd myApp` <br>
 $ `ionic cordova platform add android` <br>
-$ `ionic build android` <br>
+$ `ionic cordova build android` <br>
 $ `ionic cordova run android` <br>
 
 
