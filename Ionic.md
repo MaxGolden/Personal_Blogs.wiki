@@ -12,6 +12,20 @@ $ `ionic cordova run android` <br>
 * `ionic start <appname>` <br> and then follow the selects.
 
 ---
+
+### ionic adding plugins
+* Creating Ionic App:  ionic start myApp blank --type ionic1
+* Moving to App Directory: cd ImageApp
+* Adding android platform: <b>ionic cordova platform add android</b>
+* Adding Plugin(camera): <b>cordova plugin add cordova-plugin-camera </b>
+* Installing Firebase to app: <b>npm install --save firebase</b>
+* Building APK: ionic build android
+* Running on Device: ionic cordova run android
+
+
+
+
+---
 ## Folders in Ionic App
 * platforms - contains your iOS and Android projects
 
