@@ -63,4 +63,9 @@ $ `ionic cordova run android` <br>
 ## Google Client ID
 489123086268-seli2h5mc947nuueubkr4q9c36dsrcep.apps.googleusercontent.com
 * Reserve ID:
-com.googleusercontent.apps.489123086268-seli2h5mc947nuueubkr4q9c36dsrcep
+* com.googleusercontent.apps.489123086268-seli2h5mc947nuueubkr4q9c36dsrcep
+* ionic cordova plugin add cordova-plugin-googleplus --variable REVERSED_CLIENT_ID=com.googleusercontent.apps.489123086268-seli2h5mc947nuueubkr4q9c36dsrcep
+
+* npm install --save @ionic-native/google-plus
+
+
