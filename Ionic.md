@@ -60,4 +60,7 @@ $ `ionic cordova run android` <br>
 * npm install karma-phantomjs-launcher --save-dev 
 * npm install angular-mocks --save-dev
 
-
+## Google Client ID
+489123086268-seli2h5mc947nuueubkr4q9c36dsrcep.apps.googleusercontent.com
+* Reserve ID:
+com.googleusercontent.apps.489123086268-seli2h5mc947nuueubkr4q9c36dsrcep
