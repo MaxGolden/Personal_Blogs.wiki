@@ -66,8 +66,12 @@ $ `ionic cordova run android` <br>
 * com.googleusercontent.apps.489123086268-seli2h5mc947nuueubkr4q9c36dsrcep
 * ionic cordova plugin add cordova-plugin-googleplus --variable REVERSED_CLIENT_ID=com.googleusercontent.apps.489123086268-seli2h5mc947nuueubkr4q9c36dsrcep
 
+* ionic cordova plugin add cordova-plugin-googleplus --variable REVERSED_CLIENT_ID=com.googleusercontent.apps.489123086268-j2sn6qdl0ofpdirikl38lgq13o48742a --variable WEB_APPLICATION_CLIENT_ID=489123086268-j2sn6qdl0ofpdirikl38lgq13o48742a.apps.googleusercontent.com
+
 * npm install --save @ionic-native/google-plus
 ## Native Storage
+
+j2sn6qdl0ofpdirikl38lgq13o48742a
 
 * ionic cordova plugin add cordova-plugin-nativestorage
 * npm install --save @ionic-native/native-storage
