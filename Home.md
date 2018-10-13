@@ -22,4 +22,3 @@ class StdOutlistener(StreamListener):
         tweet = TextBlob(all_data["example"])
 
 ```
-
