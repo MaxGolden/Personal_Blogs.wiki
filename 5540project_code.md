@@ -97,7 +97,7 @@ BrandsTrim2 = Brands.drop('count')
 Locality = places.join(BrandsTrim2, on='name')
 Locality.sort(f.desc('country')).show(50)
 ```
-#### 2. Top language tweets
+#### 2. Top language tweets about beer
 
 ```
 import org.apache.hadoop.fs.{FileSystem,Path}
@@ -115,18 +115,27 @@ var lang = lang_count.orderBy(desc("counts"))
 |   es|  1560|
 |   ru|   964|
 |   fr|   919|
-
-#### 5. Top verified twitter users that drink/hashtag/tweet about beer
+val lang = spark.sql("SELECT user.lang, text, user.favourites_count FROM tweets")
+var lang_n = lang .filter($"text".contains("beer"))
+#### 5. Top favorited twitter users that drink/hashtag/tweet about beer
 
 ```scala
 import org.apache.hadoop.fs.{FileSystem,Path}
 FileSystem.get(sc.hadoopConfiguration).listStatus(new Path("hdfs://")).foreach(x => println(x.getPath))
 val df = spark.read.json("hdfs://localhost:9000/input_dir/tweets.json")
 df.createOrReplaceTempView("tweets")
-val fav = spark.sql("SELECT user.name, user.favourites_count FROM tweets WHERE user.verified = true")
-//var fav5 = fav.select(col("name"),col("followers_count"),explode(col("hashtag")).as("tags"))
+val fav = spark.sql("SELECT user.name, text, user.favourites_count FROM tweets WHERE user.verified = true")
+//val fav = spark.sql("SELECT user.name, text, user.favourites_count FROM tweets")
+
+//hashtag
+//val fav2 = spark.sql("SELECT user.name, text, user.favourites_count, entities.hashtags.text as hashtags FROM tweets")
+//var fav3 = fav2.select(col("name"),col("text"),col("favourites_count"), explode(col("hashtags")).as("tags"))
+//var fav_n = fav3.filter($"tags".contains("beer"))
+
+
 var fav_new = fav.orderBy(desc("favourites_count"))
-//df.filter($"foo".contains("bar"))
+//fav.filter($"text".contains("beer")).show(10)
+//var fav_n = fav.filter($"text".contains("beer")).show(10)
 +------------------+----------------+
 |              name|favourites_count|
 +------------------+----------------+
