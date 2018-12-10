@@ -19,8 +19,7 @@ temp.coalesce(1).write.json("/tweetCountByDate")
 ```
 
 ```
-SELECT date_trunc('day', TO_TIMESTAMP(timestamp_ms/1000)) AS timee, COUNT(*) AS countt 
-FROM tweets GROUP BY date_trunc('day', TO_TIMESTAMP(timestamp_ms/1000)) ORDER BY timee
+val temp_max = spark.spl("SELECT user.name, user.followers_count, user.description, user.favourites_count FROM brands where brands.url != 'null' and verified = true")
 
 ```
 4) Top beers/brands by locality
@@ -79,7 +78,10 @@ MentionCounts = mentions.groupBy('name').count()
 BrandsTrim = Brands.select('name')
 BrMentions = BrandsTrim.join(MentionCounts, on='name')
 BrMentions.show(50)
-Top Beer Brands by Locality
+```
+#### Top Beer Brands by Locality
+
+```python
 places = jsonData.select("place", explode("entities.user_mentions").alias("mentions")).\
 select("mentions.name", "place.country")
 places = places.dropna().groupBy('name', 'country').count()
