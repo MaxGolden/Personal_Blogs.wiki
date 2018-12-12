@@ -1,5 +1,9 @@
 ## How to use Docker
 
+df = spark.read.json(["fileName1","fileName2"])
+df = spark.read.json("data/*json")
+val text sc.textFile("file1,file2....")
+
 ### 1 install docker
 
 // docker login
