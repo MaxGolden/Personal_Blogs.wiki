@@ -24,6 +24,9 @@ docker exec -it spark bash // Linux bash
 ```
 #### There are some .ipynb created by me, you can upload your local file and use your local dataset and then get the results, all done
 
+#### docker cp //home/jovyan/work/. spark://home/jovyan/
+#### cp //home/jovyan/work/tweets.json //home/jovyan/
+
 
 ## Others
 
@@ -52,7 +55,7 @@ docker run -p 8888:8888 -v /c/Users/Max/docker/jupyter:/home/jovyan/work --name 
 docker pull "image"
 docker login
 docker run -ut ubuntu
-docker commit username/name:2
+docker commit ID username/name:2
 docker push username/name:2
 
 docker exec -it spark bash
